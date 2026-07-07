@@ -1,0 +1,48 @@
+﻿<html>
+<head>
+<title>prueba de ESTEFANIA</title>
+</head>
+<body> 
+
+<MARQUEE BEHAVIOR=ALTERNANTE BGCOLOR="GREEN" SCROLLDELAY=50>MARAVILLAS DE COLOMBIA</MARQUEE>
+
+<MARQUEE WIDTH=50% HEIGTH=80% ALIGN=BOTTOM><P ALIGN="CENTER"><FONT COLOR="ORANGE" SIZE="10"> MARAVILLAS DE COLOMBIA</FONT></P></MARQUEE>
+
+<P ALIGN=LEFT">EN COLOMBIA UN DIVERSIDAD :<BR> PARAMOS FLORA Y FAUNA  <BR> DIFERENTES PISOS TERMICOS <BR> VISITALA</P>
+
+<P ALING="CENTER><FONT COLOR="GREEN"SIZE="7">MIS CREACIONES</FONT></P>
+
+<P ALIGN="RIGHT"><FONT COLOR="RED" SIZE="5">UNA GRAN UBICACION GEOGRAFICA<BR> EN SUR AMERICA<BR>IMAGENES</FONT></P>
+
+<main>
+<h1>bienvenida-ESTEFANIA</h1>
+</main>
+<img src="imagen1.jpg">
+<img src="imagen2.jpg">
+
+<video controls width="400">
+<source src="video1.mp4"> type="video/mp4">
+</video>
+
+<br><br>
+    
+<Audio controls>
+<source src="canción1.mp3">
+</audio> 
+
+<br><br>
+
+<a href="taller.docx" target="_blank">
+Abrir documento Word
+</a> 
+
+<br><br>
+
+<a href="http://sharevideo1.com/v/ZzJDaUNFZm45ZGs=?t=ytb&f=co" target=_blank"> 
+ver video sobre la historia de colombia
+</a>
+
+</body>
+</html>
+
+
